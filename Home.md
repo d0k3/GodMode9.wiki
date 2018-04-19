@@ -1,4 +1,4 @@
-[[https://github.com/d0k3/GodMode9/blob/master/resources/logo.png]]
+[[https://github.com/d0k3/GodMode9/blob/master/resources/wiki.png]]
 
 Welcome to the GodMode9 Wiki!
 
