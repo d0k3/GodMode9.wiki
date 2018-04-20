@@ -22,7 +22,7 @@ Explicitness necessitates the usage of quotation marks `" "`.
 
 Incorrect: `echo Hello World`
 
-Correct: `echo "Hello Word"`
+Correct: `echo "Hello World"`
 
 ### Skipping lines
 `\n`
