@@ -37,9 +37,8 @@ Phrases that are too long may become unreadable if they fill past the right edge
 **Example 5:**
 `echo "Hello \nWorld"`
 
-Hello
-
-World
+> Hello  
+> World
 
 In order to skip two lines, care is needed to add ` ` between the two `\n`.
 
