@@ -47,7 +47,7 @@ In order to skip two lines, care is needed to add ` ` between the two `\n`.
 
 `echo "Hello \n\nWorld"`
 
-> Hello
+> Hello  
 > World
 
 **Example 7:**
