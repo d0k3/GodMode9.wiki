@@ -47,15 +47,13 @@ In order to skip two lines, care is needed to add ` ` between the two `\n`.
 
 `echo "Hello \n\nWorld"`
 
-Hello
-
-World
+> Hello
+> World
 
 **Example 7:**
 
 `echo "Hello \n \nWorld"`
 
-Hello
-
-
-World
+> Hello
+>
+> World
