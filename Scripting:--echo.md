@@ -16,7 +16,7 @@ In general, one worded, simple, or continuous phrases may be implicitly stated.
 
 There are limitations for phrases containing certain char, including ` ` `-#$%`
 
-These phrases fall under the explicit category in which quotation marks `" "` are necessary.
+These phrases fall under the explicit category in which quotation marks `" "` are necessary. These _can_ be escaped via the use of a backslash, but this should only really be used when there is one character that needs to be escaped.
 
 **Example 3:**
 
@@ -29,6 +29,8 @@ Correct: `echo "Hello World"`
 Incorrect: `echo 0:/Nintendo 3DS/`
 
 Correct: `echo "0:/Nintendo 3DS/"`
+
+Also correct (not recommended): `echo 0:/Nintendo\ 3DS/`
 
 ### Skipping lines
 
