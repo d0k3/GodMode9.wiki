@@ -1,4 +1,4 @@
-(Work In Progress) This page delves into greater details about the `echo` command.
+This page delves into greater details about the `echo` command.
 
 ### Character Set
 Including the blank space ` `, these are the available char.
