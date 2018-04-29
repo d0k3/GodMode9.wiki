@@ -4,7 +4,7 @@ This page delves into greater details about the `chk` command.
 The `chk` command is used to check two values against each other (this is not case-sensitive).
 
 ### Syntax & Example
-`chk <arg1> <arg2>`
+`chk <arg1> <arg2>`  
 Example:
 `chk $[HAX] ntrboot`
 
