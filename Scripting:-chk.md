@@ -20,8 +20,8 @@ True: `chk HeLlO hElLo`
 
 **Example 2**  
 False: `chk hello bye`  
-False: `chk hello hello.`  
 False: `chk hello konichiwa`  
+False: `chk hello hello.` 
 False: `chk zero 0`
 
 ## Notes
