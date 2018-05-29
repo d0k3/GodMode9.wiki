@@ -27,6 +27,7 @@ Variables may hold empty or null placeholder values.
 `set VARIABLE ""`  
 `echo $[VARIABLE]`  
 
+**Output:**  
 >
 
 ### Environmental Variables
