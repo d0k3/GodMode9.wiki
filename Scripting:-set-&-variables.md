@@ -31,7 +31,7 @@ Variables may hold empty or null placeholder values.
 >
 
 ### Environmental Variables
-These are variables in which their values cannot redefined. 
+These are preset variables integral to GodMode9 in which their values cannot redefined. 
 
 **Example 2**   
 `echo $[GM9OUT]`  
