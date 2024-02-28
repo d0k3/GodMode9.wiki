@@ -9,7 +9,7 @@ Example:
 `echo "NAND backup has been restored."`
 
 #### Character Set
-Including the blank space ` `, these are the available char.  
+Including the blank space ` `, these are the available characters:  
 ```!#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~```
 
 ### Implicit vs Explicit Statements  
